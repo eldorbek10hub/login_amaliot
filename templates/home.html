@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Details</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+<body>
+    <form method="post">
+        {% csrf_token %}
+        <h2>Ma'lumtlarni kiriting</h2>
+        <label for="">Ish ID:</label>
+        <input type="text" value="Auto-generated" readonly>
+
+        <label for="">Ishchi nomi</label>
+        {{ form.name }}
+
+        <label for="">Ishchi Email</label>
+        {{ form.email }}
+
+        <label for="">Tel raqam</label>
+        {{ form.cantact }}
+
+        <input type="submit" value="Saqlash">
+    </form>
+</body>
+</html>
